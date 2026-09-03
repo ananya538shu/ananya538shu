@@ -1,15 +1,15 @@
-# 💫 Hi 👋, I'm ananya shukla
-**A passionate full stack devloper with AI/ML || software Engineer || **
+# 💫 Hi 👋, I'm Ananya shukla
+**A passionate full stack Engineer with AI/ML || software Engineer || **
 
 Email Me 👉 ✉️ **ananya.v.shukla12@gmail.com** For Collaboration/Project or Anything Else. 😊😊
 
-- 🔭 **I’m currently working on:** i am currently working on full stack projects
-- 🌱 **I’m currently learning:** java/python/SQL/AI/ML/full stack devlopment
+- 🔭 **I’m currently working on:**  full stack projects and real time problem solving projects.
+- 🌱 **I’m currently learning:** java/python/java script /AI/ML.
 - 👯 **I’m looking to collaborate on:** full stack .AI/ML & Hackathon project
 - 💬 **Ask me about:** Python /java/SQl/HTML/Css/Power BI and AI
 - 📫 **How to reach me:** ananya.v.shukla12@gmail.com
 - 😄 **Pronouns:** she
-- ⚡ **Fun fact:** I Lovelearning new technologies and building new projects
+- ⚡ **Fun fact:** I Love learning new technologies and building new projects
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/anan1231658) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/ananya-shukla-8934b23a6) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:ananya.v.shukla12@gmail.com)
 <!-- Snake Game Repo View -->
